@@ -1,0 +1,400 @@
+indicadores_economicos_argentina:
+  descripcion: "Indicadores clave de la economía argentina entre 1980 y 2023: PIB (PPP y nominal), PIB per cápita, crecimiento real del PIB, inflación, desempleo y deuda pública."
+  fuente: "Everything Explained (resumen de Wikipedia)"
+  datos_por_año:
+    - año: 1980
+      pib_ppp_mill_usd: 172.5
+      pib_per_capita_ppp_usd: 6172.5
+      pib_nominal_mill_usd: 233.7
+      pib_per_capita_nominal_usd: 8361.2
+      pib_crecimiento_real_pct: 0.7
+      inflacion_pct: null
+      desempleo_pct: 3.0
+      deuda_publica_pct_gdp: null
+    - año: 1981
+      pib_ppp_mill_usd: 178.0
+      pib_per_capita_ppp_usd: 6256.5
+      pib_nominal_mill_usd: 189.8
+      pib_per_capita_nominal_usd: 6671.4
+      pib_crecimiento_real_pct: -5.7
+      inflacion_pct: null
+      desempleo_pct: 5.0
+      deuda_publica_pct_gdp: null
+    - año: 1982
+      pib_ppp_mill_usd: 183.0
+      pib_per_capita_ppp_usd: 6327.2
+      pib_nominal_mill_usd: 94.3
+      pib_per_capita_nominal_usd: 3257.9
+      pib_crecimiento_real_pct: -3.1
+      inflacion_pct: null
+      desempleo_pct: 4.5
+      deuda_publica_pct_gdp: null
+    - año: 1983
+      pib_ppp_mill_usd: 197.3
+      pib_per_capita_ppp_usd: 6725.1
+      pib_nominal_mill_usd: 116.3
+      pib_per_capita_nominal_usd: 3962.7
+      pib_crecimiento_real_pct: 3.7
+      inflacion_pct: null
+      desempleo_pct: 5.0
+      deuda_publica_pct_gdp: null
+    - año: 1984
+      pib_ppp_mill_usd: 208.5
+      pib_per_capita_ppp_usd: 6988.1
+      pib_nominal_mill_usd: 130.5
+      pib_per_capita_nominal_usd: 4374.8
+      pib_crecimiento_real_pct: 2.0
+      inflacion_pct: null
+      desempleo_pct: 5.0
+      deuda_publica_pct_gdp: null
+    - año: 1985
+      pib_ppp_mill_usd: 200.2
+      pib_per_capita_ppp_usd: 6595.2
+      pib_nominal_mill_usd: 98.6
+      pib_per_capita_nominal_usd: 3248.7
+      pib_crecimiento_real_pct: -7.0
+      inflacion_pct: null
+      desempleo_pct: 6.3
+      deuda_publica_pct_gdp: null
+    - año: 1986
+      pib_ppp_mill_usd: 218.8
+      pib_per_capita_ppp_usd: 7117.3
+      pib_nominal_mill_usd: 118.6
+      pib_per_capita_nominal_usd: 3857.0
+      pib_crecimiento_real_pct: 7.1
+      inflacion_pct: null
+      desempleo_pct: 6.3
+      deuda_publica_pct_gdp: null
+    - año: 1987
+      pib_ppp_mill_usd: 229.9
+      pib_per_capita_ppp_usd: 7393.6
+      pib_nominal_mill_usd: 121.6
+      pib_per_capita_nominal_usd: 3910.0
+      pib_crecimiento_real_pct: 2.5
+      inflacion_pct: null
+      desempleo_pct: 6.0
+      deuda_publica_pct_gdp: null
+    - año: 1988
+      pib_ppp_mill_usd: 233.3
+      pib_per_capita_ppp_usd: 7413.9
+      pib_nominal_mill_usd: 142.4
+      pib_per_capita_nominal_usd: 4524.5
+      pib_crecimiento_real_pct: -2.0
+      inflacion_pct: null
+      desempleo_pct: 6.5
+      deuda_publica_pct_gdp: null
+    - año: 1989
+      pib_ppp_mill_usd: 225.5
+      pib_per_capita_ppp_usd: 7077.1
+      pib_nominal_mill_usd: 91.4
+      pib_per_capita_nominal_usd: 2867.3
+      pib_crecimiento_real_pct: -7.0
+      inflacion_pct: null
+      desempleo_pct: 8.0
+      deuda_publica_pct_gdp: null
+    - año: 1990
+      pib_ppp_mill_usd: 230.8
+      pib_per_capita_ppp_usd: 7094.5
+      pib_nominal_mill_usd: 158.0
+      pib_per_capita_nominal_usd: 4857.8
+      pib_crecimiento_real_pct: -1.3
+      inflacion_pct: null
+      desempleo_pct: 7.6
+      deuda_publica_pct_gdp: null
+    - año: 1991
+      pib_ppp_mill_usd: 263.6
+      pib_per_capita_ppp_usd: 7996.3
+      pib_nominal_mill_usd: 212.0
+      pib_per_capita_nominal_usd: 6429.5
+      pib_crecimiento_real_pct: 10.5
+      inflacion_pct: null
+      desempleo_pct: 6.5
+      deuda_publica_pct_gdp: null
+    - año: 1992
+      pib_ppp_mill_usd: 297.4
+      pib_per_capita_ppp_usd: 8899.4
+      pib_nominal_mill_usd: 255.8
+      pib_per_capita_nominal_usd: 7653.7
+      pib_crecimiento_real_pct: 10.3
+      inflacion_pct: null
+      desempleo_pct: 7.1
+      deuda_publica_pct_gdp: 25.0
+    - año: 1993
+      pib_ppp_mill_usd: 323.5
+      pib_per_capita_ppp_usd: 9537.8
+      pib_nominal_mill_usd: 264.4
+      pib_per_capita_nominal_usd: 7796.2
+      pib_crecimiento_real_pct: 6.3
+      inflacion_pct: null
+      desempleo_pct: 11.6
+      deuda_publica_pct_gdp: 26.9
+    - año: 1994
+      pib_ppp_mill_usd: 349.7
+      pib_per_capita_ppp_usd: 10178.7
+      pib_nominal_mill_usd: 287.8
+      pib_per_capita_nominal_usd: 8378.7
+      pib_crecimiento_real_pct: 5.8
+      inflacion_pct: null
+      desempleo_pct: 13.3
+      deuda_publica_pct_gdp: 28.4
+    - año: 1995
+      pib_ppp_mill_usd: 346.8
+      pib_per_capita_ppp_usd: 9972.8
+      pib_nominal_mill_usd: 288.5
+      pib_per_capita_nominal_usd: 8295.1
+      pib_crecimiento_real_pct: -2.8
+      inflacion_pct: null
+      desempleo_pct: 18.9
+      deuda_publica_pct_gdp: 30.7
+    - año: 1996
+      pib_ppp_mill_usd: 372.7
+      pib_per_capita_ppp_usd: 10589.9
+      pib_nominal_mill_usd: 304.3
+      pib_per_capita_nominal_usd: 8645.5
+      pib_crecimiento_real_pct: 5.5
+      inflacion_pct: null
+      desempleo_pct: 18.8
+      deuda_publica_pct_gdp: 32.6
+    - año: 1997
+      pib_ppp_mill_usd: 409.9
+      pib_per_capita_ppp_usd: 11512.5
+      pib_nominal_mill_usd: 327.4
+      pib_per_capita_nominal_usd: 9196.5
+      pib_crecimiento_real_pct: null
+      inflacion_pct: null
+      desempleo_pct: null
+      deuda_publica_pct_gdp: null
+    - año: 1998
+      pib_ppp_mill_usd: 430.5
+      pib_per_capita_ppp_usd: 11955.7
+      pib_nominal_mill_usd: 334.2
+      pib_per_capita_nominal_usd: 9283.2
+      pib_crecimiento_real_pct: 3.9
+      inflacion_pct: 0.9
+      desempleo_pct: 14.8
+      deuda_publica_pct_gdp: 34.1
+    - año: 1999
+      pib_ppp_mill_usd: 421.8
+      pib_per_capita_ppp_usd: 11587.1
+      pib_nominal_mill_usd: 317.0
+      pib_per_capita_nominal_usd: 8709.1
+      pib_crecimiento_real_pct: -3.4
+      inflacion_pct: -1.2
+      desempleo_pct: 16.1
+      deuda_publica_pct_gdp: 38.9
+    - año: 2000
+      pib_ppp_mill_usd: 427.9
+      pib_per_capita_ppp_usd: 11633.0
+      pib_nominal_mill_usd: 317.8
+      pib_per_capita_nominal_usd: 8638.5
+      pib_crecimiento_real_pct: -0.8
+      inflacion_pct: -0.9
+      desempleo_pct: 17.1
+      deuda_publica_pct_gdp: 40.8
+    - año: 2001
+      pib_ppp_mill_usd: 418.3
+      pib_per_capita_ppp_usd: 11256.7
+      pib_nominal_mill_usd: 300.4
+      pib_per_capita_nominal_usd: 8085.4
+      pib_crecimiento_real_pct: -4.4
+      inflacion_pct: -1.1
+      desempleo_pct: 19.2
+      deuda_publica_pct_gdp: 48.0
+    - año: 2002
+      pib_ppp_mill_usd: 378.5
+      pib_per_capita_ppp_usd: 10089.1
+      pib_nominal_mill_usd: 112.5
+      pib_per_capita_nominal_usd: 2997.6
+      pib_crecimiento_real_pct: -10.9
+      inflacion_pct: 25.9
+      desempleo_pct: 22.5
+      deuda_publica_pct_gdp: 147.2
+    - año: 2003
+      pib_ppp_mill_usd: 420.5
+      pib_per_capita_ppp_usd: 11104.7
+      pib_nominal_mill_usd: 142.4
+      pib_per_capita_nominal_usd: 3761.1
+      pib_crecimiento_real_pct: 9.0
+      inflacion_pct: 13.4
+      desempleo_pct: 17.3
+      deuda_publica_pct_gdp: 125.2
+    - año: 2004
+      pib_ppp_mill_usd: 470.3
+      pib_per_capita_ppp_usd: 12303.2
+      pib_nominal_mill_usd: 164.9
+      pib_per_capita_nominal_usd: 4314.1
+      pib_crecimiento_real_pct: 8.9
+      inflacion_pct: 4.4
+      desempleo_pct: 13.6
+      deuda_publica_pct_gdp: 117.9
+    - año: 2005
+      pib_ppp_mill_usd: 528.0
+      pib_per_capita_ppp_usd: 13691.2
+      pib_nominal_mill_usd: 199.3
+      pib_per_capita_nominal_usd: 5163.6
+      pib_crecimiento_real_pct: 8.9
+      inflacion_pct: 9.6
+      desempleo_pct: 11.6
+      deuda_publica_pct_gdp: null
+    - año: 2006
+      pib_ppp_mill_usd: 232.9
+      pib_per_capita_ppp_usd: 5976.1
+      pib_nominal_mill_usd: 15090.3
+      pib_per_capita_nominal_usd: 588.1
+      pib_crecimiento_real_pct: 8.0
+      inflacion_pct: 10.9
+      desempleo_pct: 10.2
+      deuda_publica_pct_gdp: 70.8
+    - año: 2007
+      pib_ppp_mill_usd: 287.9
+      pib_per_capita_ppp_usd: 7315.7
+      pib_nominal_mill_usd: 16728.5
+      pib_per_capita_nominal_usd: 658.4
+      pib_crecimiento_real_pct: 9.0
+      inflacion_pct: 8.8
+      desempleo_pct: 8.5
+      deuda_publica_pct_gdp: 62.1
+    - año: 2008
+      pib_ppp_mill_usd: 363.5
+      pib_per_capita_ppp_usd: 9146.8
+      pib_nominal_mill_usd: 17567.3
+      pib_per_capita_nominal_usd: 698.2
+      pib_crecimiento_real_pct: 4.1
+      inflacion_pct: 8.6
+      desempleo_pct: 7.9
+      deuda_publica_pct_gdp: 53.8
+    - año: 2009
+      pib_ppp_mill_usd: 334.6
+      pib_per_capita_ppp_usd: 8337.8
+      pib_nominal_mill_usd: 16472.3
+      pib_per_capita_nominal_usd: 661.1
+      pib_crecimiento_real_pct: -5.9
+      inflacion_pct: 6.3
+      desempleo_pct: 8.7
+      deuda_publica_pct_gdp: 55.4
+    - año: 2010
+      pib_ppp_mill_usd: 424.7
+      pib_per_capita_ppp_usd: 10413.0
+      pib_nominal_mill_usd: 18063.9
+      pib_per_capita_nominal_usd: 736.8
+      pib_crecimiento_real_pct: 10.1
+      inflacion_pct: 10.5
+      desempleo_pct: 7.8
+      deuda_publica_pct_gdp: 43.5
+    - año: 2011
+      pib_ppp_mill_usd: 527.6
+      pib_per_capita_ppp_usd: 12787.8
+      pib_nominal_mill_usd: 19322.2
+      pib_per_capita_nominal_usd: 797.3
+      pib_crecimiento_real_pct: 6.0
+      inflacion_pct: 9.8
+      desempleo_pct: 7.2
+      deuda_publica_pct_gdp: 38.9
+    - año: 2012
+      pib_ppp_mill_usd: 579.7
+      pib_per_capita_ppp_usd: 13889.8
+      pib_nominal_mill_usd: 19641.4
+      pib_per_capita_nominal_usd: 819.7
+      pib_crecimiento_real_pct: -1.0
+      inflacion_pct: 10.0
+      desempleo_pct: 7.2
+      deuda_publica_pct_gdp: 40.4
+    - año: 2013
+      pib_ppp_mill_usd: 611.5
+      pib_per_capita_ppp_usd: 14488.8
+      pib_nominal_mill_usd: 20131.7
+      pib_per_capita_nominal_usd: 849.6
+      pib_crecimiento_real_pct: 2.4
+      inflacion_pct: 10.6
+      desempleo_pct: 7.1
+      deuda_publica_pct_gdp: 43.5
+    - año: 2014
+      pib_ppp_mill_usd: 563.6
+      pib_per_capita_ppp_usd: 13208.8
+      pib_nominal_mill_usd: 19683.8
+      pib_per_capita_nominal_usd: 839.9
+      pib_crecimiento_real_pct: -2.5
+      inflacion_pct: null
+      desempleo_pct: 7.3
+      deuda_publica_pct_gdp: 44.7
+    - año: 2015
+      pib_ppp_mill_usd: 642.5
+      pib_per_capita_ppp_usd: 14895.3
+      pib_nominal_mill_usd: 20105.2
+      pib_per_capita_nominal_usd: 867.2
+      pib_crecimiento_real_pct: 2.7
+      inflacion_pct: null
+      desempleo_pct: 6.5
+      deuda_publica_pct_gdp: 52.6
+    - año: 2016
+      pib_ppp_mill_usd: 556.8
+      pib_per_capita_ppp_usd: 12772.9
+      pib_nominal_mill_usd: 20307.9
+      pib_per_capita_nominal_usd: 885.2
+      pib_crecimiento_real_pct: -2.1
+      inflacion_pct: null
+      desempleo_pct: 8.5
+      deuda_publica_pct_gdp: 53.1
+    - año: 2017
+      pib_ppp_mill_usd: 643.9
+      pib_per_capita_ppp_usd: 14618.3
+      pib_nominal_mill_usd: 23597.1
+      pib_per_capita_nominal_usd: 1039.3
+      pib_crecimiento_real_pct: 2.8
+      inflacion_pct: 25.7
+      desempleo_pct: 8.4
+      deuda_publica_pct_gdp: 57.0
+    - año: 2018
+      pib_ppp_mill_usd: 524.4
+      pib_per_capita_ppp_usd: 11786.4
+      pib_nominal_mill_usd: 23290.6
+      pib_per_capita_nominal_usd: 1036.3
+      pib_crecimiento_real_pct: -2.6
+      inflacion_pct: 34.3
+      desempleo_pct: 9.2
+      deuda_publica_pct_gdp: 85.2
+    - año: 2019
+      pib_ppp_mill_usd: 451.8
+      pib_per_capita_ppp_usd: 10054.0
+      pib_nominal_mill_usd: 23007.8
+      pib_per_capita_nominal_usd: 1033.7
+      pib_crecimiento_real_pct: -2.0
+      inflacion_pct: 53.5
+      desempleo_pct: 9.8
+      deuda_publica_pct_gdp: 88.8
+    - año: 2020
+      pib_ppp_mill_usd: 389.1
+      pib_per_capita_ppp_usd: 8571.9
+      pib_nominal_mill_usd: 20792.5
+      pib_per_capita_nominal_usd: 942.2
+      pib_crecimiento_real_pct: -9.9
+      inflacion_pct: 42.0
+      desempleo_pct: 11.6
+      deuda_publica_pct_gdp: 102.8
+    - año: 2021
+      pib_ppp_mill_usd: 486.7
+      pib_per_capita_ppp_usd: 10631.7
+      pib_nominal_mill_usd: 23817.0
+      pib_per_capita_nominal_usd: 1083.4
+      pib_crecimiento_real_pct: 10.7
+      inflacion_pct: 48.4
+      desempleo_pct: 8.7
+      deuda_publica_pct_gdp: 80.8
+    - año: 2022
+      pib_ppp_mill_usd: 630.6
+      pib_per_capita_ppp_usd: 13619.9
+      pib_nominal_mill_usd: 26483.6
+      pib_per_capita_nominal_usd: 1226.2
+      pib_crecimiento_real_pct: 5.0
+      inflacion_pct: 72.4
+      desempleo_pct: 6.8
+      deuda_publica_pct_gdp: 84.7
+    - año: 2023
+      pib_ppp_mill_usd: 621.8
+      pib_per_capita_ppp_usd: 13297.4
+      pib_nominal_mill_usd: 26506.1
+      pib_per_capita_nominal_usd: 1239.5
+      pib_crecimiento_real_pct: -2.5
+      inflacion_pct: 121.7
+      desempleo_pct: 7.4
+      deuda_publica_pct_gdp: 89.5
